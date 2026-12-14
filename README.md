@@ -45,59 +45,12 @@ The `data/` directory should have the following structure:
 ```
 data
 ├── diffusion_datasets
-│   ├── dalle
-│   │   └── 1_fake
-│   ├── glide_100_10
-│   │   └── 1_fake
-│   ├── glide_100_27
-│   │   └── 1_fake
-│   ├── glide_50_27
-│   │   └── 1_fake
-│   ├── guided
-│   │   └── 1_fake
-│   ├── imagenet
-│   │   └── 0_real
-│   ├── laion
-│   │   └── 0_real
-│   ├── ldm_100
-│   │   └── 1_fake
-│   ├── ldm_200
-│   │   └── 1_fake
-│   └── ldm_200_cfg
-│       └── 1_fake
 ├── ForenSynths
 │   ├── test
 │   ├── train
 │   └── val
 │
 └── GANGen
-    ├── AttGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── BEGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── CramerGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── InfoMaxGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── MMDGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── RelGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── S3GAN
-    │   ├── 0_real
-    │   └── 1_fake
-    ├── SNGAN
-    │   ├── 0_real
-    │   └── 1_fake
-    └── STGAN
-        ├── 0_real
-        └── 1_fake
 ```
 
 ## Model Evaluation
